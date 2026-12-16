@@ -19,7 +19,7 @@ Only about 12% of the 37,211 customers in the training data said yes. A model th
 
 These are the scores recorded in the notebook.
 
-**The simplest model won.** Stacking three models scored higher in cross-validation and lower on data it hadn't seen, so I kept the single one.
+**The simplest model won.** Stacking three models scored higher in cross-validation and lower on data it hadn't seen, so the single model was the final pick.
 
 ## How it was built
 
